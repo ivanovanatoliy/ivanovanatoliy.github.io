@@ -16,7 +16,12 @@
 }
 
 * { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
+/* Keep room for the scrollbar on every page, so the layout does not shift
+   between a short page and one long enough to scroll. */
+html {
+  -webkit-text-size-adjust: 100%;
+  scrollbar-gutter: stable;
+}
 body {
   margin: 0;
   background: var(--bg);
