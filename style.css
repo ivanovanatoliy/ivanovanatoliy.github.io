@@ -1,0 +1,199 @@
+:root {
+  --bg: #fcfcfa;
+  --fg: #1b1b19;
+  --muted: #66655f;
+  --rule: #dcdbd5;
+  --link: #1d4e89;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161615;
+    --fg: #e7e5df;
+    --muted: #a09e96;
+    --rule: #343330;
+    --link: #93b9e6;
+  }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+a {
+  color: var(--link);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+a:hover { text-decoration-thickness: 2px; }
+p { margin: 0 0 1rem; }
+
+.wrap {
+  max-width: 62rem;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Top bar: name on the left, tabs on the right. */
+.topbar { border-bottom: 1px solid var(--rule); }
+.topbar .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.3rem 2rem;
+  padding-top: 1.15rem;
+  padding-bottom: 0.85rem;
+}
+.site-name {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.site-name a {
+  color: var(--fg);
+  text-decoration: none;
+}
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.7rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+nav a {
+  display: inline-block;
+  padding: 0.2rem 0;
+  border-bottom: 2px solid transparent;
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+nav a:hover { color: var(--fg); }
+nav a[aria-current="page"] {
+  border-bottom-color: var(--fg);
+  color: var(--fg);
+}
+
+/* Photo and contacts on the left, page content on the right. */
+.layout {
+  display: grid;
+  grid-template-columns: 13rem minmax(0, 1fr);
+  column-gap: 3.75rem;
+  padding-top: 3rem;
+  padding-bottom: 2rem;
+}
+.profile img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+.profile .role {
+  margin: 1rem 0 0;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.profile .program {
+  margin: 0.15rem 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+.profile ul {
+  margin: 0.9rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.95rem;
+  line-height: 1.85;
+}
+.profile .place { color: var(--muted); }
+
+main { max-width: 38rem; }
+h1 {
+  margin: 0 0 1.4rem;
+  font-size: 1.9rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+h2 {
+  margin: 2.6rem 0 1.1rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+h1 + h2 { margin-top: 0; }
+.item { margin: 0 0 1.7rem; }
+.item h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.meta {
+  margin: 0.2rem 0 0.45rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+.meta .years { white-space: nowrap; }
+.meta span + span::before {
+  content: "\00B7";
+  margin: 0 0.5em;
+}
+.item p:last-child { margin-bottom: 0; }
+
+footer .wrap { padding-bottom: 2.5rem; }
+footer p {
+  margin: 0;
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 46rem) {
+  body { font-size: 17px; }
+  /* Tighter tabs, so all four stay on one line on a phone. */
+  nav ul { gap: 0 1rem; }
+  nav a {
+    font-size: 0.74rem;
+    letter-spacing: 0.1em;
+  }
+  .layout {
+    grid-template-columns: 1fr;
+    padding-top: 1.75rem;
+  }
+  /* On a phone the photo sits beside the role and contacts. */
+  .profile {
+    display: grid;
+    grid-template-columns: 6.5rem minmax(0, 1fr);
+    column-gap: 1.1rem;
+    align-items: start;
+    margin-bottom: 1.75rem;
+  }
+  .profile img { grid-row: 1 / span 3; }
+  .profile .role { margin-top: 0; }
+  .profile ul {
+    margin-top: 0.4rem;
+    line-height: 1.6;
+  }
+  /* Inner pages start with their content; contacts stay on the first page. */
+  .sub .profile { display: none; }
+  h1 { font-size: 1.7rem; }
+}

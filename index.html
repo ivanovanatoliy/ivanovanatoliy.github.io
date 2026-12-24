@@ -4,229 +4,51 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Anatolii Ivanov</title>
-<meta name="description" content="Anatolii Ivanov. Labor economics, public policy, causal inference and machine learning. MIT Data, Economics, and Design of Policy.">
-<style>
-  :root {
-    --bg: #fcfcfa;
-    --fg: #1b1b19;
-    --muted: #66655f;
-    --rule: #dcdbd5;
-    --link: #1d4e89;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #161615;
-      --fg: #e7e5df;
-      --muted: #a09e96;
-      --rule: #343330;
-      --link: #93b9e6;
-    }
-  }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--fg);
-    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
-    font-size: 18px;
-    line-height: 1.6;
-  }
-  main {
-    max-width: 41rem;
-    margin: 0 auto;
-    padding: 4.5rem 1.5rem 3rem;
-  }
-  a {
-    color: var(--link);
-    text-decoration: underline;
-    text-decoration-thickness: 1px;
-    text-underline-offset: 3px;
-  }
-  a:hover { text-decoration-thickness: 2px; }
-  h1 {
-    margin: 0 0 0.35rem;
-    font-size: 2.1rem;
-    font-weight: 600;
-    line-height: 1.2;
-  }
-  /* The contact line wraps between items. Each item carries its dot in its
-     left padding, and the row is shifted left by the same amount, so the dot
-     of the first item on every line falls outside the header and is clipped. */
-  header {
-    margin: 0 -4px;
-    padding: 0 4px;
-    overflow: hidden;
-  }
-  .contact {
-    display: flex;
-    flex-wrap: wrap;
-    margin: 0 0 2.4rem -1.2em;
-    color: var(--muted);
-    font-size: 0.95rem;
-  }
-  .contact span {
-    position: relative;
-    padding-left: 1.2em;
-    white-space: nowrap;
-  }
-  .contact span + span::before {
-    content: "\00B7";
-    position: absolute;
-    left: 0;
-    width: 1.2em;
-    text-align: center;
-  }
-  .meta span + span::before {
-    content: "\00B7";
-    margin: 0 0.5em;
-  }
-  h2 {
-    margin: 3rem 0 1.1rem;
-    padding-bottom: 0.45rem;
-    border-bottom: 1px solid var(--rule);
-    color: var(--muted);
-    font-size: 0.8rem;
-    font-weight: 600;
-    letter-spacing: 0.13em;
-    text-transform: uppercase;
-  }
-  p { margin: 0 0 1rem; }
-  .item { margin: 0 0 1.6rem; }
-  .item h3 {
-    margin: 0;
-    font-size: 1.05rem;
-    font-weight: 600;
-    line-height: 1.35;
-  }
-  .meta {
-    margin: 0.2rem 0 0.45rem;
-    color: var(--muted);
-    font-size: 0.92rem;
-    line-height: 1.45;
-  }
-  .item p:last-child { margin-bottom: 0; }
-  .edu {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-  }
-  .edu li {
-    display: grid;
-    grid-template-columns: 1fr auto;
-    column-gap: 1.5rem;
-    margin: 0 0 0.9rem;
-  }
-  .edu .degree { font-weight: 600; line-height: 1.35; }
-  .edu .school { grid-column: 1; color: var(--muted); font-size: 0.92rem; }
-  .edu .years {
-    grid-column: 2;
-    grid-row: 1;
-    color: var(--muted);
-    font-size: 0.92rem;
-    white-space: nowrap;
-  }
-  footer {
-    margin-top: 3.5rem;
-    padding-top: 1rem;
-    border-top: 1px solid var(--rule);
-    color: var(--muted);
-    font-size: 0.85rem;
-  }
-  @media (max-width: 34rem) {
-    body { font-size: 17px; }
-    main { padding-top: 2.75rem; }
-    h1 { font-size: 1.8rem; }
-    .edu li { grid-template-columns: 1fr; }
-    .edu .years { grid-column: 1; grid-row: auto; }
-  }
-</style>
+<meta name="description" content="Anatolii Ivanov, master's student in Data, Economics, and Design of Policy at MIT. Labor economics, public policy, causal inference and machine learning.">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
 
-<header>
-  <h1>Anatolii Ivanov</h1>
-  <p class="contact">
-    <span>Cambridge, MA</span><span><a href="mailto:anatoliy@mit.edu">anatoliy@mit.edu</a></span><span><a href="Ivanov_CV.pdf">CV</a></span><span><a href="https://github.com/ivanovanatoliy">GitHub</a></span><span><a href="https://www.linkedin.com/in/ivanovanatoliy">LinkedIn</a></span>
-  </p>
+<header class="topbar">
+  <div class="wrap">
+    <h1 class="site-name"><a href="index.html">Anatolii Ivanov</a></h1>
+    <nav aria-label="Site">
+      <ul>
+        <li><a href="index.html" aria-current="page">About</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="engineering.html">Engineering</a></li>
+        <li><a href="Ivanov_CV.pdf">CV</a></li>
+      </ul>
+    </nav>
+  </div>
 </header>
 
-<section>
-  <p>After several years as a software engineer, I am pivoting to economics through MIT's master's program in Data, Economics, and Design of Policy (DEDP), on the Public Policy track. The most interesting topic to me is how AI is changing the labor market and what helps workers adapt when demand for their skills changes.</p>
-  <p>This topic is personal for me: as a developer, I see AI shrinking an entire high-skilled industry, with new models replacing people who spent decades building their skills. Programming is the example I know best, but I am interested in this change in every occupation.</p>
-  <p>I am also in my second year at the Yandex School of Data Analysis (YSDA), where I study machine learning and applied statistics and work on a research project in causal inference.</p>
-</section>
+<div class="wrap layout">
+  <aside class="profile">
+    <img src="photo.jpg" width="413" height="531" alt="Portrait of Anatolii Ivanov">
+    <p class="role">Master's student, MIT</p>
+    <p class="program">Data, Economics, and Design of Policy</p>
+    <ul>
+      <li class="place">Cambridge, MA</li>
+      <li><a href="mailto:anatoliy@mit.edu">anatoliy@mit.edu</a></li>
+      <li><a href="https://github.com/ivanovanatoliy">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/ivanovanatoliy">LinkedIn</a></li>
+    </ul>
+  </aside>
 
-<section>
-  <h2>Research</h2>
+  <main>
+    <p>After several years as a software engineer, I am pivoting to economics through MIT's master's program in Data, Economics, and Design of Policy (DEDP), on the Public Policy track. The most interesting topic to me is how AI is changing the labor market and what helps workers adapt when demand for their skills changes.</p>
+    <p>This topic is personal for me: as a developer, I see AI shrinking an entire high-skilled industry, with new models replacing people who spent decades building their skills. Programming is the example I know best, but I am interested in this change in every occupation.</p>
+    <p>I am also in my second year at the Yandex School of Data Analysis (YSDA), where I study machine learning and applied statistics and work on a <a href="research.html">research project in causal inference</a>.</p>
 
-  <div class="item">
-    <h3>Estimating Causal Effects in Graphs with Feedback under Incomplete Information about Their Edges</h3>
-    <p class="meta"><span>Research project at YSDA</span><span>2026–present</span><span>Supervised by Professor Maksim Sharaev (Skoltech)</span></p>
-    <p>The project is on estimating causal effects in systems with feedback, where variables affect each other over time. We want to predict the long-run effect of changing one of the rules in such a system before the change is made. Building on <a href="https://economics.mit.edu/sites/default/files/2023-10/lucas_policy.pdf">McKay and Wolf's work on policy counterfactuals</a>, we estimate this effect from data collected under the old rule and from the system's responses to one-off experimental shocks. I write the simulations for the project in Python.</p>
-  </div>
-</section>
+    <h2>Research interests</h2>
+    <p>Labor economics, public policy, causal inference and machine learning.</p>
+  </main>
+</div>
 
-<section>
-  <h2>Engineering</h2>
+<footer>
+  <div class="wrap"><p>Last updated December 2026</p></div>
+</footer>
 
-  <p>As an engineer, I have built web applications, the databases behind them and the integrations between large systems, in industries from banking to education technology. I have written production code in a team for years, in SQL, C# and JavaScript among other languages.</p>
-
-  <div class="item">
-    <h3>AI agents for software development</h3>
-    <p class="meta"><span>EPAM Systems, for Pearson's online schools</span><span>2023–2027</span></p>
-    <p>I built AI agents that automated a large part of my own job, then ran workshops and helped other teams start using the same tools.</p>
-  </div>
-
-  <div class="item">
-    <h3>Career program application</h3>
-    <p class="meta"><span>EPAM Systems, for Pearson's online schools</span><span>2023–2027</span></p>
-    <p>A system that lets students at Pearson's online schools enrol in a career-guidance program. I delivered it as the project's key developer.</p>
-  </div>
-
-  <div class="item">
-    <h3>Integration service</h3>
-    <p class="meta"><span>Snegirsoft</span><span>2019–2022</span></p>
-    <p>A service that synchronizes and transforms records of business units between corporate systems, including an integration with Active Directory. I led its discovery phase, architecture and development.</p>
-  </div>
-
-  <div class="item">
-    <h3>Digital wallet</h3>
-    <p class="meta"><span>OpenWay Group</span><span>2018–2019</span></p>
-    <p>A digital wallet for card payments, built for a bank in the UAE. I managed the project and set the technical requirements with the client.</p>
-  </div>
-</section>
-
-<section>
-  <h2>Education</h2>
-
-  <ul class="edu">
-    <li>
-      <span class="degree">Master of Applied Science in Data, Economics, and Design of Policy, Public Policy track</span>
-      <span class="school">Massachusetts Institute of Technology</span>
-      <span class="years">Expected 2027</span>
-    </li>
-    <li>
-      <span class="degree">Data Analysis and Artificial Intelligence in Applied Science</span>
-      <span class="school">Yandex School of Data Analysis</span>
-      <span class="years">2025–2027</span>
-    </li>
-    <li>
-      <span class="degree">MicroMasters in Data, Economics, and Design of Policy</span>
-      <span class="school">Massachusetts Institute of Technology, MITx</span>
-      <span class="years">2023–2024</span>
-    </li>
-    <li>
-      <span class="degree">Bachelor in Information Systems and Technologies</span>
-      <span class="school">ITMO University</span>
-      <span class="years">2015–2019</span>
-    </li>
-  </ul>
-</section>
-
-<footer>Last updated December 2026</footer>
-
-</main>
 </body>
 </html>
