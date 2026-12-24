@@ -17,7 +17,7 @@
         <li><a href="index.html">About</a></li>
         <li><a href="research.html" aria-current="page">Research</a></li>
         <li><a href="engineering.html">Engineering</a></li>
-        <li><a href="Ivanov_CV.pdf">CV</a></li>
+        <li><a href="https://www.dropbox.com/scl/fi/xzyi1dl417rk6xr89l7dc/cv_academic.pdf?rlkey=koc0pkucwxf52mtxg8e1d3e3q&amp;st=d0oofkcc&amp;dl=0">CV</a></li>
       </ul>
     </nav>
   </div>
@@ -43,8 +43,8 @@
 
     <div class="item">
       <h3>Estimating Causal Effects in Graphs with Feedback under Incomplete Information about Their Edges</h3>
-      <p class="meta"><span>Research project at the Yandex School of Data Analysis</span><span class="years">2026–present</span><span>Supervised by Professor Maksim Sharaev (Skoltech)</span></p>
-      <p>The project is on estimating causal effects in systems with feedback, where variables affect each other over time. We want to predict the long-run effect of changing one of the rules in such a system before the change is made. Building on <a href="https://economics.mit.edu/sites/default/files/2023-10/lucas_policy.pdf">McKay and Wolf's work on policy counterfactuals</a>, we estimate this effect from data collected under the old rule and from the system's responses to one-off experimental shocks. I write the simulations for the project in Python.</p>
+      <p class="meta"><span>Yandex School of Data Analysis</span><span class="years">2026–present</span><span>Advisor: Maksim Sharaev (Skoltech)</span></p>
+      <p>In a causal graph with cycles, a change in one variable travels along the edges and eventually returns to where it started. This project asks how the long-run mean of a variable shifts when the weight of a single edge changes. The shift is estimated from impulse responses to temporary shocks, an approach adapted from <a href="https://economics.mit.edu/sites/default/files/2023-10/lucas_policy.pdf">McKay and Wolf (2023)</a>. The main question is how much partial knowledge of the graph improves the estimate. When an edge is known to be absent, the response at some horizons has to be zero, so its noisy estimate can be left out. Simulations on a linear model with a one-period lag measure how the estimation error and the width and coverage of the confidence intervals change as more edges are checked.</p>
     </div>
   </main>
 </div>
