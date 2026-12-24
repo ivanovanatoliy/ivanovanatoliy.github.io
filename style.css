@@ -175,7 +175,7 @@ footer p {
 
 @media (max-width: 46rem) {
   body { font-size: 17px; }
-  /* Tighter tabs, so all four stay on one line on a phone. */
+  /* Tighter tabs on a phone, where the five of them take two lines. */
   nav ul { gap: 0 1rem; }
   nav a {
     font-size: 0.74rem;
