@@ -138,10 +138,7 @@ h2 {
   text-transform: uppercase;
 }
 h1 + h2 { margin-top: 0; }
-.intro {
-  margin-bottom: 1.9rem;
-  color: var(--muted);
-}
+.intro { margin-bottom: 1.9rem; }
 .item { margin: 0 0 1.7rem; }
 .item h3 {
   margin: 0;
