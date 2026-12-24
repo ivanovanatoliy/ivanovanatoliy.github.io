@@ -97,7 +97,7 @@ nav a[aria-current="page"] {
   grid-template-columns: 13rem minmax(0, 1fr);
   column-gap: 3.75rem;
   padding-top: 3rem;
-  padding-bottom: 2rem;
+  padding-bottom: 4rem;
 }
 .profile img {
   display: block;
@@ -163,15 +163,6 @@ h1 + h2 { margin-top: 0; }
   margin: 0 0.5em;
 }
 .item p:last-child { margin-bottom: 0; }
-
-footer .wrap { padding-bottom: 2.5rem; }
-footer p {
-  margin: 0;
-  padding-top: 1rem;
-  border-top: 1px solid var(--rule);
-  color: var(--muted);
-  font-size: 0.85rem;
-}
 
 @media (max-width: 46rem) {
   body { font-size: 17px; }
